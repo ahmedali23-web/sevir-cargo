@@ -492,6 +492,147 @@ export const seedDatabase = (): Database => {
           description: l("صور وفيديوهات من عمليات مؤسسة السفير للخدمات: المكاتب، الموانئ، تجهيز الشحنات، ووصول البضائع.", "Photos and videos from SEVIR CARGO operations: offices, ports, shipment preparation and cargo arrival.", "Photos et vidéos des opérations de SEVIR CARGO : bureaux, ports, préparation des expéditions et arrivée des marchandises."),
         },
       },
+      air: {
+        hero: {
+          eyebrow: l("الشحن الجوي", "AIR FREIGHT", "FRET AÉRIEN"),
+          title: l("الشحن الجوي من الصين إلى موريتانيا", "Air Freight from China to Mauritania", "Fret aérien de la Chine vers la Mauritanie"),
+          text: l("نوفر لكم حلول الشحن الجوي للبضائع التي تحتاج إلى سرعة أكبر في الوصول، مع متابعة دقيقة لمراحل الشحنة، بدءًا من ترتيبات التسليم والتحميل في المطار، مرورًا بمتابعة الرحلة الجوية، وصولًا إلى موريتانيا واستلام البضائع.", "We provide air freight solutions for shipments that require faster delivery, with careful follow-up at every stage, from airport delivery and loading arrangements to flight monitoring, arrival in Mauritania and cargo receipt.", "Nous proposons des solutions de fret aérien pour les marchandises nécessitant une livraison plus rapide, avec un suivi attentif à chaque étape, depuis les formalités de remise et de chargement à l’aéroport jusqu’au suivi du vol, à l’arrivée en Mauritanie et à la réception des marchandises."),
+          image: "/images/cargo-plane-sky.webp",
+        },
+        intro: {
+          eyebrow: l("خدمة الشحن الجوي", "AIR FREIGHT SERVICE", "SERVICE DE FRET AÉRIEN"),
+          title: l("سرعة في الوصول، ومتابعة في كل مرحلة", "Fast delivery, followed at every stage", "Une livraison rapide, suivie à chaque étape"),
+          text: l("ندرس طبيعة البضاعة ووزنها وحجمها ووجهتها، ونوضح لكم الخيارات المناسبة والتكاليف والمدة المتوقعة قبل تنفيذ عملية الشحن.", "We assess the nature, weight, dimensions and destination of your goods, and explain the available options, costs and estimated transit time before proceeding.", "Nous étudions la nature, le poids, les dimensions et la destination de vos marchandises, puis nous vous présentons les options disponibles, les coûts et les délais estimés avant l’expédition."),
+        },
+        features: [
+          {
+            id: "af-speed",
+            icon: "clock",
+            title: l("أسرع من الشحن البحري", "Faster than sea freight", "Plus rapide que le fret maritime"),
+            text: l("مناسب للشحنات التي تحتاج وصولًا سريعًا، مع تقليص زمن الانتظار مقارنة بالشحن البحري.", "Ideal when your goods need to arrive quickly, cutting waiting time compared with sea freight.", "Idéal lorsque vos marchandises doivent arriver rapidement, avec un temps d’attente réduit par rapport au fret maritime."),
+          },
+          {
+            id: "af-follow",
+            icon: "shield",
+            title: l("متابعة دقيقة في كل مرحلة", "Careful follow-up at every stage", "Un suivi attentif à chaque étape"),
+            text: l("نتابع شحنتكم من التسليم في المطار حتى الوصول والاستلام، ونطلعكم على المستجدات.", "We follow your shipment from airport delivery to arrival and receipt, keeping you updated.", "Nous suivons votre envoi de la remise à l’aéroport jusqu’à l’arrivée et la réception, en vous tenant informé."),
+          },
+          {
+            id: "af-goods",
+            icon: "package",
+            title: l("مناسب للبضائع الخفيفة وذات القيمة", "Suits lightweight, valuable goods", "Adapté aux biens légers de valeur"),
+            text: l("خيار عملي للمستندات العاجلة وقطع الغيار والعينات والشحنات الصغيرة ذات القيمة.", "A practical option for urgent documents, spare parts, samples and small valuable shipments.", "Une option pratique pour les documents urgents, les pièces de rechange, les échantillons et les petits envois de valeur."),
+          },
+          {
+            id: "af-docs",
+            icon: "fileCheck",
+            title: l("إجراءات ومستندات واضحة", "Clear procedures and documents", "Procédures et documents clairs"),
+            text: l("نوضح لكم المستندات والخطوات المطلوبة حسب طبيعة البضاعة ووجهتها قبل التنفيذ.", "We explain the required documents and steps according to your goods and destination before proceeding.", "Nous vous expliquons les documents et étapes requis selon vos marchandises et la destination, avant l’expédition."),
+          },
+          {
+            id: "af-route",
+            icon: "globe",
+            title: l("من الصين إلى موريتانيا", "From China to Mauritania", "De la Chine vers la Mauritanie"),
+            text: l("ندرس الوجهة والمسار الأنسب لشحنتكم ونوضح الخيارات المتاحة قبل التنفيذ.", "We assess the destination and the most suitable route for your shipment and explain the available options before proceeding.", "Nous étudions la destination et l’itinéraire le plus adapté à votre envoi et présentons les options disponibles avant l’expédition."),
+          },
+          {
+            id: "af-team",
+            icon: "headset",
+            title: l("تواصل سريع وواضح", "Fast and clear communication", "Une communication rapide et claire"),
+            text: l("فريق يجيب عن استفساراتكم عبر قنوات التواصل الرسمية ويوضح لكم حالة الشحنة.", "A team that answers your questions through our official channels and keeps you informed about your shipment.", "Une équipe qui répond à vos questions via nos canaux officiels et vous informe de l’état de votre envoi."),
+          },
+        ],
+        goods: {
+          eyebrow: l("البضائع المناسبة", "SUITABLE GOODS", "MARCHANDISES ADAPTÉES"),
+          title: l("ما الذي يناسب الشحن الجوي؟", "What suits air freight?", "Quelles marchandises pour le fret aérien ?"),
+          text: l("الشحن الجوي مثالي للبضائع التي تحتاج سرعة في الوصول، مثل:", "Air freight is ideal for goods that need fast delivery, such as:", "Le fret aérien est idéal pour les marchandises nécessitant une livraison rapide, comme :"),
+          items: {
+            ar: ["المستندات العاجلة", "قطع الغيار", "العينات", "البضائع الخفيفة ذات القيمة", "الشحنات الصغيرة العاجلة"],
+            en: ["Urgent documents", "Spare parts", "Samples", "Lightweight valuable goods", "Small urgent shipments"],
+            fr: ["Documents urgents", "Pièces de rechange", "Échantillons", "Biens légers de valeur", "Petits envois urgents"],
+          },
+        },
+        stages: {
+          eyebrow: l("مراحل الخدمة", "SERVICE STAGES", "ÉTAPES DU SERVICE"),
+          title: l("من الاستلام إلى التسليم", "From receipt to handover", "De la réception à la remise"),
+          text: l("نرافق شحنتكم الجوية مرحلة بمرحلة، ونحرص على توضيح ما هو مطلوب منكم وما نتولاه عنكم.", "We accompany your air shipment stage by stage, clarifying what is required from you and what we handle.", "Nous accompagnons votre envoi aérien étape par étape, en précisant ce qui vous incombe et ce que nous prenons en charge."),
+          steps: [
+            {
+              id: "af-s1",
+              icon: "warehouse",
+              title: l("استلام الشحنة وتجهيزها", "Receiving and preparing the shipment", "Réception et préparation de l’envoi"),
+              text: l("نستلم البضاعة وندرس طبيعتها ووزنها وأبعادها تمهيدًا لاختيار الخيار الأنسب.", "We receive the goods and review their nature, weight and dimensions to select the right option.", "Nous recevons les marchandises et étudions leur nature, leur poids et leurs dimensions afin de choisir la meilleure option."),
+            },
+            {
+              id: "af-s2",
+              icon: "clipboard",
+              title: l("الوزن والأبعاد والمستندات", "Weight, dimensions and documents", "Poids, dimensions et documents"),
+              text: l("نوضح المستندات والإجراءات المطلوبة حسب طبيعة البضاعة ووجهتها قبل التنفيذ.", "We explain the required documents and procedures according to the goods and destination before proceeding.", "Nous précisons les documents et procédures requis selon les marchandises et la destination, avant l’expédition."),
+            },
+            {
+              id: "af-s3",
+              icon: "container",
+              title: l("التحميل في المطار", "Loading at the airport", "Chargement à l’aéroport"),
+              text: l("تنسيق التسليم والتحميل في المطار وفق الترتيبات المتفق عليها.", "Airport delivery and loading coordinated according to the agreed arrangements.", "La remise et le chargement à l’aéroport sont coordonnés selon les arrangements convenus."),
+            },
+            {
+              id: "af-s4",
+              icon: "plane",
+              title: l("الرحلة الجوية والمتابعة", "The flight and follow-up", "Le vol et le suivi"),
+              text: l("تبدأ الرحلة الجوية، ونبقيكم على اطلاع بمستجدات الشحنة خلالها.", "The flight begins, and we keep you informed of updates throughout the journey.", "Le vol commence, et nous vous tenons informé des évolutions tout au long du trajet."),
+            },
+            {
+              id: "af-s5",
+              icon: "globe",
+              title: l("الوصول والاستلام", "Arrival and receipt", "Arrivée et réception"),
+              text: l("تصل البضائع إلى موريتانيا ويتم تنسيق استلامها وتسليمها لكم.", "The goods arrive in Mauritania and their receipt and handover to you are coordinated.", "Les marchandises arrivent en Mauritanie et leur réception et remise sont coordonnées."),
+            },
+          ],
+        },
+        speed: {
+          eyebrow: l("لماذا الشحن الجوي؟", "WHY AIR FREIGHT?", "POURQUOI LE FRET AÉRIEN ?"),
+          title: l("الوقت عامل حاسم في كثير من الشحنات", "Time is decisive for many shipments", "Le temps est décisif pour de nombreuses expéditions"),
+          text: l("عندما يكون الموعد أضيق من زمن الشحن البحري، يوفر الشحن الجوي وصولًا أسرع بكثير مع متابعة مستمرة لحالة الشحنة في مراحلها، بدءًا من التسليم في المطار حتى الاستلام.", "When deadlines are tighter than sea transit allows, air freight delivers much faster with continuous follow-up at every stage, from airport delivery to receipt.", "Lorsque les délais sont plus serrés que le transit maritime ne le permet, le fret aérien livre beaucoup plus vite avec un suivi continu à chaque étape, de la remise à l’aéroport jusqu’à la réception."),
+          points: {
+            ar: ["وصول أسرع للشحنات العاجلة", "متابعة مستمرة لحالة الشحنة", "مناسب عند ضيق المواعيد والالتزامات", "تنسيق واضح قبل التنفيذ وبعده"],
+            en: ["Faster delivery for urgent shipments", "Continuous follow-up on your shipment", "Suitable when deadlines are tight", "Clear coordination before and after"],
+            fr: ["Livraison plus rapide pour les envois urgents", "Un suivi continu de votre envoi", "Adapté aux délais serrés", "Une coordination claire avant et après"],
+          },
+        },
+        faqs: {
+          eyebrow: l("الأسئلة الشائعة", "FAQ", "FAQ"),
+          title: l("أسئلة عن الشحن الجوي", "Air freight questions", "Questions sur le fret aérien"),
+          items: [
+            {
+              question: l("كم تستغرق مدة الشحن الجوي؟", "How long does air freight take?", "Quel est le délai du fret aérien ?"),
+              answer: l("تختلف المدة حسب الوجهة والجدولة والمسار. بعد دراسة طبيعة البضاعة ووزنها ووجهتها، نوضح لكم المدة المتوقعة قبل تنفيذ الشحن.", "Timing varies by destination, schedule and route. After reviewing your goods, weight and destination, we explain the estimated transit time before proceeding.", "Les délais varient selon la destination, les horaires et l’itinéraire. Après étude de vos marchandises, de leur poids et de leur destination, nous précisons le délai estimé avant l’expédition."),
+            },
+            {
+              question: l("هل الشحن الجوي أغلى من البحري؟", "Is air freight more expensive than sea freight?", "Le fret aérien coûte-t-il plus cher que le maritime ?"),
+              answer: l("عادةً ما تكون تكلفة الشحن الجوي للكيلوغرام أعلى من البحري، لأنه أسرع بكثير. تعتمد التكلفة على الوزن والحجم والوجهة وطبيعة البضاعة، ونوضح لكم الخيارات قبل التنفيذ.", "Air freight usually costs more per kilogram than sea freight because it is much faster. Cost depends on weight, volume, destination and the nature of the goods, and we explain the options before proceeding.", "Le fret aérien coûte généralement plus cher au kilo que le maritime, car il est beaucoup plus rapide. Le coût dépend du poids, du volume, de la destination et de la nature des marchandises, et nous présentons les options avant l’expédition."),
+            },
+            {
+              question: l("ما البضائع المناسبة للشحن الجوي؟", "What goods suit air freight?", "Quelles marchandises conviennent au fret aérien ?"),
+              answer: l("المستندات العاجلة وقطع الغيار والعينات والبضائع الخفيفة ذات القيمة والشحنات الصغيرة التي تحتاج وصولًا سريعًا.", "Urgent documents, spare parts, samples, lightweight valuable goods and small shipments that need fast delivery.", "Les documents urgents, les pièces de rechange, les échantillons, les biens légers de valeur et les petits envois nécessitant une livraison rapide."),
+            },
+            {
+              question: l("كيف أتابع شحنتي الجوية؟", "How can I follow my air shipment?", "Comment suivre mon envoi aérien ?"),
+              answer: l("يمكنكم التواصل معنا عبر واتساب أو قنوات التواصل الرسمية، وسنطلعكم على مراحل الشحنة ومستجداتها من التسليم في المطار حتى الاستلام.", "Reach us on WhatsApp or through our official channels, and we will keep you updated on your shipment stages from airport delivery to receipt.", "Contactez-nous sur WhatsApp ou via nos canaux officiels, et nous vous tiendrons informé des étapes de votre envoi, de la remise à l’aéroport jusqu’à la réception."),
+            },
+          ],
+        },
+        cta: {
+          title: l("جاهز لشحن شحنتك جوًا؟", "Ready to ship by air?", "Prêt à expédier par avion ?"),
+          text: l("تواصل معنا عبر واتساب أو قنوات التواصل الرسمية، وسنوضح لك الخيارات المناسبة لشحنتك الجوية.", "Reach us on WhatsApp or through our official channels and we will explain the right air options for your shipment.", "Contactez-nous sur WhatsApp ou via nos canaux officiels et nous vous présenterons les options aériennes adaptées à votre envoi."),
+          primary: l("تواصل معنا", "Contact us", "Contactez-nous"),
+          secondary: l("اكتشف الشحن البحري", "Explore sea freight", "Découvrir le fret maritime"),
+          image: "/images/uld-loader.webp",
+        },
+        seo: {
+          title: l("الشحن الجوي من الصين إلى موريتانيا | مؤسسة السفير للخدمات", "Air Freight from China to Mauritania | SEVIR CARGO", "Fret aérien de la Chine vers la Mauritanie | SEVIR CARGO"),
+          description: l("خدمة الشحن الجوي من الصين إلى موريتانيا مع مؤسسة السفير للخدمات: سرعة ومتابعة دقيقة للبضائع العاجلة والخفيفة، من التسليم في المطار حتى الاستلام.", "Air freight from China to Mauritania with SEVIR CARGO: speed and careful follow-up for urgent and lightweight goods, from airport delivery to receipt.", "Fret aérien de la Chine vers la Mauritanie avec SEVIR CARGO : rapidité et suivi attentif des marchandises urgentes et légères, de la remise à l’aéroport jusqu’à la réception."),
+        },
+      },
     },
     services: [
       {
@@ -530,7 +671,7 @@ export const seedDatabase = (): Database => {
         id: "svc-services",
         slug: "import-facilitation",
         icon: "clipboard",
-        image: "/images/office-roundtable.webp",
+        image: "/images/handshake.webp",
         title: l("تقديم الخدمات والتسهيلات", "Services and import facilitation", "Services et facilitation de l’importation"),
         short: l("مرافقة عملية في الخدمات والتسهيلات المتعلقة بالاستيراد.", "Practical support with import-related services and facilitation.", "Un accompagnement concret pour les services et facilitations liés à l’importation."),
         description: l("نساعدكم على فهم الخدمات والتسهيلات المرتبطة بعملية الاستيراد، ونوضح لكم الخطوات والإجراءات المتوقعة قبل الانتقال إلى المرحلة التالية. هدفنا أن تقللوا من المفاجآت، وأن تتعاملوا مع كل مرحلة بمعرفة واطمئنان.", "We help you understand the services and facilitation involved in importing and explain the expected steps and procedures before moving forward. Our goal is to reduce surprises and help you approach each stage with clarity and confidence.", "Nous vous aidons à comprendre les services et facilitations liés à l’importation et vous expliquons les étapes et procédures attendues avant d’avancer. Notre objectif : réduire les surprises et vous permettre d’aborder chaque étape avec clarté et confiance."),
@@ -597,11 +738,11 @@ export const seedDatabase = (): Database => {
         image: "/images/uld-loader.webp",
         title: l("الشحن الجوي", "Air freight", "Fret aérien"),
         short: l("شحن جوي سريع للبضائع العاجلة والخفيفة من الصين إلى موريتانيا، مع متابعة حتى الاستلام.", "Fast air freight for urgent and lightweight cargo from China to Mauritania, with follow-up until receipt.", "Fret aérien rapide pour les marchandises urgentes et légères de la Chine vers la Mauritanie, avec suivi jusqu’à la réception."),
-        description: l("نوفر الشحن الجوي للبضائع التي تحتاج سرعة أكبر من الشحن البحري، مثل الشحنات العاجلة والبضائع الخفيفة ذات القيمة. ندرس طبيعة البضاعة ووزنها ووجهتها، ونوضح لكم الخيارات المناسبة والخطوات المتوقعة قبل التنفيذ، مع متابعة الشحنة حتى وصولها واستلامها.", "We offer air freight for cargo that needs to move faster than sea freight, such as urgent shipments and lightweight, valuable goods. We review the nature, weight and destination of your goods, explain the suitable options and expected steps before proceeding, and follow the shipment through to arrival and receipt.", "Nous proposons le fret aérien pour les marchandises qui doivent voyager plus vite que par mer, comme les envois urgents et les biens légers de valeur. Nous étudions la nature, le poids et la destination de vos marchandises, nous vous expliquons les options adaptées et les étapes prévues avant l’exécution, et nous suivons l’envoi jusqu’à son arrivée et sa réception."),
+        description: l("نوفر الشحن الجوي للبضائع التي تحتاج سرعة أكبر من الشحن البحري، مثل الشحنات العاجلة والبضائع الخفيفة ذات القيمة. ندرس طبيعة البضاعة ووزنها ووجهتها، ونوضح لكم الخيارات المناسبة والخطوات المتوقعة قبل التنفيذ، من ترتيبات التسليم والتحميل في المطار، إلى متابعة الرحلة الجوية خطوة بخطوة، حتى وصول البضائع واستلامها. يناسب هذا النوع من الشحن المستندات العاجلة وقطع الغيار والعينات والبضائع الخفيفة ذات القيمة.", "We offer air freight for cargo that needs to move faster than sea freight, such as urgent shipments and lightweight, valuable goods. We review the nature, weight and destination of your goods, explain the suitable options and expected steps before proceeding, and follow the shipment through to arrival and receipt. From airport delivery and loading arrangements, through flight follow-up step by step, to the arrival and receipt of your goods. This option suits urgent documents, spare parts, samples and lightweight valuable goods.", "Nous proposons le fret aérien pour les marchandises qui doivent voyager plus vite que par mer, comme les envois urgents et les biens légers de valeur. Nous étudions la nature, le poids et la destination de vos marchandises, nous vous expliquons les options adaptées et les étapes prévues avant l’exécution, et nous suivons l’envoi jusqu’à son arrivée et sa réception. Des formalités de remise et de chargement à l’aéroport au suivi du vol étape par étape, jusqu’à l’arrivée et la réception de vos marchandises. Cette option convient aux documents urgents, aux pièces de rechange, aux échantillons et aux biens légers de valeur."),
         features: {
-          ar: ["تنسيق ترتيبات الشحن الجوي والتحميل في المطار", "خيار مناسب للبضائع العاجلة والخفيفة", "توضيح طبيعة الخدمة حسب الوزن والوجهة", "متابعة الشحنة حتى الاستلام"],
-          en: ["Coordination of air freight and airport loading arrangements", "Suitable for urgent and lightweight cargo", "Clear options based on weight and destination", "Follow-up until receipt"],
-          fr: ["Coordination du fret aérien et des opérations à l’aéroport", "Adapté aux marchandises urgentes et légères", "Des options claires selon le poids et la destination", "Un suivi jusqu’à la réception"],
+          ar: ["تنسيق ترتيبات الشحن الجوي والتحميل في المطار", "خيار مناسب للبضائع العاجلة والخفيفة", "توضيح طبيعة الخدمة حسب الوزن والوجهة", "متابعة الشحنة حتى الاستلام", "خيارات مرنة حسب سرعة التسليم المطلوبة", "تنسيق الاستلام والتسليم عند الوصول"],
+          en: ["Coordination of air freight and airport loading arrangements", "Suitable for urgent and lightweight cargo", "Clear options based on weight and destination", "Follow-up until receipt", "Flexible options based on the required delivery speed", "Coordinated receipt and handover on arrival"],
+          fr: ["Coordination du fret aérien et des opérations à l’aéroport", "Adapté aux marchandises urgentes et légères", "Des options claires selon le poids et la destination", "Un suivi jusqu’à la réception", "Des options flexibles selon le délai souhaité", "Une réception et une remise coordonnées à l’arrivée"],
         },
         order: 7,
         published: true,
@@ -669,6 +810,13 @@ export const seedDatabase = (): Database => {
         question: l("هل يتوفر الشحن الجوي لديكم؟", "Do you offer air freight?", "Proposez-vous le fret aérien ?"),
         answer: l("نعم، يتوفر الشحن الجوي للبضائع التي تحتاج سرعة أكبر، مثل الشحنات العاجلة والخفيفة. تختلف المدة والتكلفة حسب طبيعة البضاعة ووزنها ووجهتها، ويمكنكم التواصل معنا عبر قنوات التواصل الرسمية لدراسة طلبكم وتوضيح الخيارات المناسبة.", "Yes, air freight is available for cargo that needs to move faster, such as urgent and lightweight shipments. Timing and cost vary by the type, weight and destination of the goods — contact us through the official channels so we can review your request and explain the suitable options.", "Oui, le fret aérien est disponible pour les marchandises qui doivent voyager plus vite, comme les envois urgents et légers. Les délais et les coûts varient selon la nature, le poids et la destination des marchandises — contactez-nous via nos canaux officiels afin d’étudier votre demande et vous présenter les options adaptées."),
         order: 9,
+        published: true,
+      },
+      {
+        id: "faq-air-compare",
+        question: l("ما الفرق بين الشحن الجوي والبحري؟", "What is the difference between air and sea freight?", "Quelle est la différence entre le fret aérien et le fret maritime ?"),
+        answer: l("الشحن البحري مناسب للكميات الكبيرة والبضائع الثقيلة، وتكلفته أقل نسبيًا لكنه يستغرق وقتًا أطول (نحو 45 يومًا من الصين إلى موريتانيا). أما الشحن الجوي فهو أسرع بكثير ويناسب الشحنات العاجلة والخفيفة، وتُحسب تكلفته حسب الوزن والحجم. نساعدكم في اختيار الأنسب لطبيعة بضاعتكم وموعدها.", "Sea freight suits large and heavy shipments: it costs relatively less but takes longer (about 45 days from China to Mauritania). Air freight is much faster and suits urgent, lightweight shipments, with costs calculated by weight and volume. We help you choose the option that fits your goods and timeline.", "Le fret maritime convient aux envois volumineux et lourds : il coûte relativement moins cher mais prend plus de temps (environ 45 jours de la Chine vers la Mauritanie). Le fret aérien est beaucoup plus rapide et adapté aux envois urgents et légers, avec des coûts calculés selon le poids et le volume. Nous vous aidons à choisir l’option adaptée à vos marchandises et à vos délais."),
+        order: 10,
         published: true,
       },
     ],

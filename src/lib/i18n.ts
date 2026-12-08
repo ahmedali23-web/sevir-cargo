@@ -3,6 +3,7 @@ import type { Locale } from "./types";
 export const ROUTES = {
   home: "/",
   services: "/services",
+  air: "/air-freight",
   about: "/about",
   journey: "/journey",
   office: "/china-office",
@@ -42,6 +43,7 @@ export const alternatePath = (pathname: string): string => {
 export const NAV_ITEMS: { key: RouteKey; labelAr: string; labelEn: string; labelFr: string }[] = [
   { key: "home", labelAr: "الرئيسية", labelEn: "Home", labelFr: "Accueil" },
   { key: "services", labelAr: "خدماتنا", labelEn: "Services", labelFr: "Services" },
+  { key: "air", labelAr: "الشحن الجوي", labelEn: "Air Freight", labelFr: "Fret aérien" },
   { key: "about", labelAr: "من نحن", labelEn: "About", labelFr: "À propos" },
   { key: "journey", labelAr: "رحلة الشحن", labelEn: "Journey", labelFr: "Parcours" },
   { key: "office", labelAr: "مكتبنا في الصين", labelEn: "China Office", labelFr: "Bureau en Chine" },
@@ -60,6 +62,7 @@ export const dictionary = {
     nav: {
       home: "الرئيسية",
       services: "خدماتنا",
+      air: "الشحن الجوي",
       about: "من نحن",
       journey: "رحلة الشحن",
       office: "مكتبنا في الصين",
@@ -189,6 +192,7 @@ export const dictionary = {
     nav: {
       home: "Home",
       services: "Services",
+      air: "Air Freight",
       about: "About",
       journey: "Journey",
       office: "China Office",
@@ -318,6 +322,7 @@ export const dictionary = {
     nav: {
       home: "Accueil",
       services: "Services",
+      air: "Fret aérien",
       about: "À propos",
       journey: "Parcours",
       office: "Bureau en Chine",

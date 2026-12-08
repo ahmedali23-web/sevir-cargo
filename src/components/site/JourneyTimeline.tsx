@@ -38,7 +38,7 @@ export function JourneyTimeline({
             </span>
           </div>
 
-          <div className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 pb-2 lg:mx-0 lg:flex-col lg:gap-0 lg:overflow-visible lg:px-0 lg:pb-0">
+          <div className="flex flex-col gap-1.5 lg:gap-0">
             {steps.map((item, index) => {
               const isActive = index === active;
               return (
@@ -47,8 +47,10 @@ export function JourneyTimeline({
                   type="button"
                   onClick={() => setActive(index)}
                   aria-pressed={isActive}
-                  className={`group relative flex shrink-0 items-center gap-3 rounded-xl px-2.5 py-2.5 text-start transition-all duration-300 lg:w-full lg:gap-3.5 lg:rounded-none lg:px-0 lg:py-3 lg:pe-3 ${
-                    isActive ? "bg-white/8 lg:bg-transparent" : "hover:bg-white/5 lg:hover:bg-transparent"
+                  className={`group relative flex w-full items-center gap-3 rounded-xl border px-3 py-3 text-start transition-all duration-300 lg:gap-3.5 lg:rounded-none lg:border-0 lg:px-0 lg:py-3 lg:pe-3 ${
+                    isActive
+                      ? "border-gold/40 bg-white/10 lg:border-0 lg:bg-transparent"
+                      : "border-white/10 bg-white/[0.03] hover:bg-white/5 lg:border-0 lg:bg-transparent lg:hover:bg-transparent"
                   }`}
                 >
                   <span
@@ -62,13 +64,13 @@ export function JourneyTimeline({
                   </span>
                   <span className="min-w-0">
                     <span
-                      className={`block whitespace-nowrap text-[0.8rem] font-bold transition-colors lg:whitespace-normal lg:text-[0.9rem] ${
+                      className={`block text-[0.92rem] font-bold leading-snug transition-colors lg:text-[0.9rem] ${
                         isActive ? "text-white" : "text-white/50 group-hover:text-white/80"
                       }`}
                     >
                       {t(item.title, locale)}
                     </span>
-                    <span className={`mt-0.5 hidden text-[0.72rem] leading-snug lg:block ${isActive ? "text-white/45" : "text-white/25"}`}>
+                    <span className={`mt-0.5 block text-[0.78rem] leading-snug lg:text-[0.72rem] ${isActive ? "text-white/45" : "text-white/25"}`}>
                       {t(item.text, locale).slice(0, 78)}
                       {t(item.text, locale).length > 78 ? "…" : ""}
                     </span>
@@ -78,11 +80,11 @@ export function JourneyTimeline({
             })}
           </div>
 
-          <div className="mt-6 hidden items-center gap-2 border-t border-white/10 pt-5 lg:flex">
+          <div className="mt-5 flex items-center gap-2 border-t border-white/10 pt-4 lg:mt-6 lg:pt-5">
             <button
               type="button"
               onClick={prev}
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-white/60 transition hover:border-gold/50 hover:text-gold"
+              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/15 text-white/60 transition hover:border-gold/50 hover:text-gold"
               aria-label={locale === "ar" ? "المرحلة السابقة" : locale === "fr" ? "Étape précédente" : "Previous stage"}
             >
               <PrevIcon className="h-4 w-4" />
@@ -90,18 +92,18 @@ export function JourneyTimeline({
             <button
               type="button"
               onClick={next}
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-white/60 transition hover:border-gold/50 hover:text-gold"
+              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/15 text-white/60 transition hover:border-gold/50 hover:text-gold"
               aria-label={locale === "ar" ? "المرحلة التالية" : locale === "fr" ? "Étape suivante" : "Next stage"}
             >
               <Arrow className="h-4 w-4" />
             </button>
-            <span className="ms-2 text-[0.72rem] text-white/30">
+            <span className="ms-2 hidden text-[0.72rem] text-white/30 sm:inline">
               {locale === "ar" ? "استخدم الأسهم للتنقل بين المراحل" : locale === "fr" ? "Utilisez les flèches pour parcourir les étapes" : "Use the arrows to explore the stages"}
             </span>
           </div>
         </div>
 
-        <div className="group relative order-1 min-h-[340px] overflow-hidden lg:order-2 lg:min-h-[500px]">
+        <div className="group relative order-1 min-h-[260px] overflow-hidden sm:min-h-[340px] lg:order-2 lg:min-h-[500px]">
           <Image
             key={images[active] ?? images[0]}
             src={images[active] ?? images[0] ?? "/images/port-loading.webp"}
@@ -127,7 +129,7 @@ export function JourneyTimeline({
               {locale === "ar" ? "المرحلة" : locale === "fr" ? "ÉTAPE" : "STAGE"} {String(active + 1).padStart(2, "0")}
             </span>
             <h3 className="mt-2 text-[1.45rem] font-extrabold text-white sm:text-[1.8rem]">{t(step.title, locale)}</h3>
-            <p className="mt-2 max-w-lg text-[0.86rem] leading-[1.9] text-white/65">{t(step.text, locale)}</p>
+            <p className="mt-2 line-clamp-3 max-w-lg text-[0.86rem] leading-[1.9] text-white/65">{t(step.text, locale)}</p>
             <div className="mt-4 flex items-center gap-2">
               <div className="h-1 flex-1 overflow-hidden rounded-full bg-white/15">
                 <div

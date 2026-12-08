@@ -218,5 +218,25 @@
     "source": "https://commons.wikimedia.org/wiki/File:Mauritanian_Bedouin.jpg",
     "width": 1920,
     "height": 2661
+  },
+  {
+    "file": "pallet-loader.jpg",
+    "title": "Aircraft container and pallet loader.JPG",
+    "author": "Jamesshliu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aircraft_container_and_pallet_loader.JPG",
+    "width": 1920,
+    "height": 1440
+  },
+  {
+    "file": "cargo-plane-sky.jpg",
+    "title": "20190206 C-17 Globemaster Kadena AB-1.jpg",
+    "author": "Balon Greyjoy",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:20190206_C-17_Globemaster_Kadena_AB-1.jpg",
+    "width": 1920,
+    "height": 622
   }
 ]

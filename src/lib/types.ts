@@ -212,6 +212,18 @@ export interface OfficeContent {
   seo: SeoFields;
 }
 
+export interface AirContent {
+  hero: { eyebrow: Localized; title: Localized; text: Localized; image: string };
+  intro: SectionHeading;
+  features: Feature[];
+  goods: { eyebrow: Localized; title: Localized; text: Localized; items: LocalizedList };
+  stages: { eyebrow: Localized; title: Localized; text: Localized; steps: JourneyStep[] };
+  speed: { eyebrow: Localized; title: Localized; text: Localized; points: LocalizedList };
+  faqs: { eyebrow: Localized; title: Localized; items: { question: Localized; answer: Localized }[] };
+  cta: CtaBlock;
+  seo: SeoFields;
+}
+
 export interface PagesContent {
   services: {
     hero: { eyebrow: Localized; title: Localized; text: Localized; image: string };
@@ -237,6 +249,7 @@ export interface PagesContent {
     intro: SectionHeading;
     seo: SeoFields;
   };
+  air: AirContent;
 }
 
 export interface Database {

@@ -17,11 +17,15 @@ export function ServiceCard({
 }) {
   const dict = dictionary[locale];
   const Arrow = locale === "ar" ? ArrowLeft : ArrowRight;
+  const href =
+    service.slug === "air-freight"
+      ? localePath(locale, "/air-freight")
+      : `${localePath(locale, "/services")}#${service.slug}`;
 
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-navy/8 bg-white shadow-[0_20px_55px_-42px_rgba(5,4,4,0.5)] transition-all duration-500 hover:-translate-y-1.5 hover:border-brand/20 hover:shadow-[0_34px_70px_-42px_rgba(5,4,4,0.55)]">
       <Link
-        href={`${localePath(locale, "/services")}#${service.slug}`}
+        href={href}
         className="relative block aspect-[16/10] overflow-hidden bg-navy/10"
         tabIndex={-1}
         aria-hidden="true"
@@ -49,7 +53,7 @@ export function ServiceCard({
         </div>
         <p className="mt-3 flex-1 text-[0.86rem] leading-[1.85] text-muted">{t(service.short, locale)}</p>
         <Link
-          href={`${localePath(locale, "/services")}#${service.slug}`}
+          href={href}
           className="mt-5 inline-flex items-center gap-1.5 text-[0.82rem] font-bold text-brand transition-colors hover:text-navy"
         >
           {dict.common.viewDetails}

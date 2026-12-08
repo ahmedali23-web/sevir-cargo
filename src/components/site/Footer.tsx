@@ -98,7 +98,11 @@ export function Footer({
               {published.map((service) => (
                 <li key={service.id}>
                   <Link
-                    href={`${localePath(locale, "/services")}#${service.slug}`}
+                    href={
+                      service.slug === "air-freight"
+                        ? localePath(locale, "/air-freight")
+                        : `${localePath(locale, "/services")}#${service.slug}`
+                    }
                     className="inline-flex items-start gap-2 text-[0.88rem] leading-relaxed text-white/55 transition hover:text-gold"
                   >
                     {t(service.title, locale)}

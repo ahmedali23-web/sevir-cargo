@@ -119,6 +119,16 @@ export function ServicesView({ locale, db }: { locale: Locale; db: Database }) {
                       {locale === "ar" ? "تواصل بخصوص هذه الخدمة" : locale === "fr" ? "Nous contacter pour ce service" : "Contact us about this service"}
                       <Arrow className="h-3.5 w-3.5" />
                     </Link>
+                    {service.id === "svc-sea" && (
+                      <Link
+                        href={localePath(locale, "/air-freight")}
+                        className="ms-2 mt-6 inline-flex items-center gap-2 rounded-full border border-brand/25 bg-brand/[0.06] px-4 py-2.5 text-[0.82rem] font-bold text-brand transition hover:border-brand/40 hover:bg-brand/[0.1]"
+                      >
+                        <Icon name="plane" className="h-4 w-4" />
+                        {t(db.pages.air.hero.title, locale)}
+                        <Arrow className="h-3.5 w-3.5" />
+                      </Link>
+                    )}
                   </div>
                 </article>
               );
