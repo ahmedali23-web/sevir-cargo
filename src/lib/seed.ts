@@ -558,6 +558,12 @@ export const seedDatabase = (): Database => {
           text: l("نرافق شحنتكم الجوية مرحلة بمرحلة، ونحرص على توضيح ما هو مطلوب منكم وما نتولاه عنكم.", "We accompany your air shipment stage by stage, clarifying what is required from you and what we handle.", "Nous accompagnons votre envoi aérien étape par étape, en précisant ce qui vous incombe et ce que nous prenons en charge."),
           steps: [
             {
+              id: "af-s0",
+              icon: "messages",
+              title: l("التواصل ودراسة الشحنة", "Contact and shipment assessment", "Contact et étude de l’envoi"),
+              text: l("تواصلون معنا عبر واتساب أو قنوات التواصل الرسمية، وندرس طبيعة البضاعة ووزنها وحجمها ووجهتها.", "Reach us on WhatsApp or through our official channels, and we review the nature, weight, dimensions and destination of your goods.", "Contactez-nous sur WhatsApp ou via nos canaux officiels, et nous étudions la nature, le poids, les dimensions et la destination de vos marchandises."),
+            },
+            {
               id: "af-s1",
               icon: "warehouse",
               title: l("استلام الشحنة وتجهيزها", "Receiving and preparing the shipment", "Réception et préparation de l’envoi"),
@@ -599,6 +605,17 @@ export const seedDatabase = (): Database => {
             fr: ["Livraison plus rapide pour les envois urgents", "Un suivi continu de votre envoi", "Adapté aux délais serrés", "Une coordination claire avant et après"],
           },
         },
+        transit: {
+          eyebrow: l("المدة والمقارنة", "TRANSIT TIME", "DÉLAIS"),
+          title: l("أيام قليلة بدل 45 يومًا", "A few days instead of 45 days", "Quelques jours au lieu de 45 jours"),
+          text: l("الشحن البحري يستغرق نحو 45 يومًا من الصين إلى موريتانيا، بينما يصل الشحن الجوي في أيام قليلة حسب الوجهة والجدولة والمسار. نوضح لكم المدة المتوقعة قبل التنفيذ بعد دراسة البضاعة.", "Sea freight takes about 45 days from China to Mauritania, while air freight arrives within a few days depending on destination, schedule and route. We explain the estimated time before proceeding, after reviewing your goods.", "Le fret maritime prend environ 45 jours de la Chine vers la Mauritanie, tandis que le fret aérien arrive en quelques jours selon la destination, les horaires et l’itinéraire. Nous précisons le délai estimé avant l’expédition, après étude de vos marchandises."),
+          seaLabel: l("الشحن البحري", "Sea freight", "Fret maritime"),
+          seaValue: "45",
+          seaUnit: l("يومًا تقريبًا", "days approx.", "jours environ"),
+          airLabel: l("الشحن الجوي", "Air freight", "Fret aérien"),
+          airValue: l("أيام قليلة", "A few days", "Quelques jours"),
+          note: l("تختلف المدة حسب الوجهة والجدولة وطبيعة البضاعة", "Timing varies by destination, schedule and the nature of the goods", "Les délais varient selon la destination, les horaires et la nature des marchandises"),
+        },
         faqs: {
           eyebrow: l("الأسئلة الشائعة", "FAQ", "FAQ"),
           title: l("أسئلة عن الشحن الجوي", "Air freight questions", "Questions sur le fret aérien"),
@@ -618,6 +635,14 @@ export const seedDatabase = (): Database => {
             {
               question: l("كيف أتابع شحنتي الجوية؟", "How can I follow my air shipment?", "Comment suivre mon envoi aérien ?"),
               answer: l("يمكنكم التواصل معنا عبر واتساب أو قنوات التواصل الرسمية، وسنطلعكم على مراحل الشحنة ومستجداتها من التسليم في المطار حتى الاستلام.", "Reach us on WhatsApp or through our official channels, and we will keep you updated on your shipment stages from airport delivery to receipt.", "Contactez-nous sur WhatsApp ou via nos canaux officiels, et nous vous tiendrons informé des étapes de votre envoi, de la remise à l’aéroport jusqu’à la réception."),
+            },
+            {
+              question: l("كيف يتم احتساب تكلفة الشحن الجوي؟", "How is air freight cost calculated?", "Comment le coût du fret aérien est-il calculé ?"),
+              answer: l("تُحسب التكلفة حسب الوزن الفعلي أو الحجمي (أيهما أكبر) والوجهة وطبيعة البضاعة. بعد دراسة شحنتكم نوضح الخيارات والتكلفة المتوقعة قبل التنفيذ.", "Cost is calculated by actual or volumetric weight (whichever is greater), destination and the nature of the goods. After reviewing your shipment, we explain the options and estimated cost before proceeding.", "Le coût est calculé selon le poids réel ou volumétrique (le plus élevé des deux), la destination et la nature des marchandises. Après étude de votre envoi, nous présentons les options et le coût estimé avant l’expédition."),
+            },
+            {
+              question: l("هل يمكن شحن البضائع الكبيرة أو الثقيلة جوًا؟", "Can large or heavy goods be shipped by air?", "Peut-on expédier par avion des marchandises volumineuses ou lourdes ?"),
+              answer: l("يعتمد ذلك على طبيعة البضاعة ووزنها وأبعادها وقيود الناقل والجدولة المتاحة. شاركونا تفاصيل الشحنة وسنوضح لكم الخيار الأنسب قبل التنفيذ.", "It depends on the nature, weight and dimensions of the goods and on carrier and schedule constraints. Share your shipment details with us and we will explain the most suitable option before proceeding.", "Cela dépend de la nature, du poids et des dimensions des marchandises, ainsi que des contraintes du transporteur et des horaires disponibles. Partagez les détails de votre envoi et nous vous présenterons l’option la plus adaptée avant l’expédition."),
             },
           ],
         },

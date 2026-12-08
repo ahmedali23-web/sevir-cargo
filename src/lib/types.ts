@@ -219,6 +219,17 @@ export interface AirContent {
   goods: { eyebrow: Localized; title: Localized; text: Localized; items: LocalizedList };
   stages: { eyebrow: Localized; title: Localized; text: Localized; steps: JourneyStep[] };
   speed: { eyebrow: Localized; title: Localized; text: Localized; points: LocalizedList };
+  transit: {
+    eyebrow: Localized;
+    title: Localized;
+    text: Localized;
+    seaLabel: Localized;
+    seaValue: string;
+    seaUnit: Localized;
+    airLabel: Localized;
+    airValue: Localized;
+    note: Localized;
+  };
   faqs: { eyebrow: Localized; title: Localized; items: { question: Localized; answer: Localized }[] };
   cta: CtaBlock;
   seo: SeoFields;

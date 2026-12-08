@@ -14,10 +14,11 @@ import { CtaSection } from "@/components/site/CtaSection";
 import { Icon } from "@/components/Icon";
 
 const STAGE_IMAGES = [
+  "/images/office-roundtable.webp",
   "/images/warehouse.webp",
   "/images/forklift-loading.webp",
-  "/images/pallet-loader.webp",
   "/images/uld-loader.webp",
+  "/images/cargo-plane-sky.webp",
   "/images/nouakchott-people.webp",
 ];
 
@@ -195,6 +196,45 @@ export function AirFreightView({ locale, db }: { locale: Locale; db: Database })
               </span>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="section bg-white">
+        <div className="container-page">
+          <SectionHeading
+            eyebrow={t(page.transit.eyebrow, locale)}
+            title={t(page.transit.title, locale)}
+            text={t(page.transit.text, locale)}
+            align="center"
+          />
+          <div className="mx-auto mt-10 grid max-w-4xl gap-4 sm:grid-cols-2">
+            <div className="rounded-[2rem] border border-navy/8 bg-paper p-6 text-center sm:p-8" data-reveal>
+              <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-navy/[0.06] text-navy">
+                <Icon name="ship" className="h-6 w-6" />
+              </span>
+              <p className="font-latin mt-4 text-[3.2rem] font-semibold leading-none tracking-tighter text-navy">
+                {page.transit.seaValue}
+              </p>
+              <p className="mt-1 text-[0.85rem] font-bold text-muted">{t(page.transit.seaUnit, locale)}</p>
+              <p className="mt-2 text-[0.95rem] font-extrabold text-navy">{t(page.transit.seaLabel, locale)}</p>
+            </div>
+            <div
+              className="relative overflow-hidden rounded-[2rem] bg-[#050404] p-6 text-center text-white sm:p-8"
+              data-reveal
+              style={{ ["--reveal-delay" as string]: "90ms" }}
+            >
+              <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-gold/15 text-gold">
+                <Icon name="plane" className="h-6 w-6" />
+              </span>
+              <p className="mt-4 text-[2.2rem] font-extrabold leading-none text-gold">
+                {t(page.transit.airValue, locale)}
+              </p>
+              <p className="mt-3 text-[0.95rem] font-extrabold">{t(page.transit.airLabel, locale)}</p>
+            </div>
+          </div>
+          <p className="mx-auto mt-5 max-w-xl text-center text-[0.85rem] text-muted" data-reveal>
+            {t(page.transit.note, locale)}
+          </p>
         </div>
       </section>
 

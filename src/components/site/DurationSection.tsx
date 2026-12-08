@@ -1,7 +1,9 @@
 import Image from "next/image";
-import { Clock } from "lucide-react";
+import Link from "next/link";
+import { ArrowLeft, ArrowRight, Clock } from "lucide-react";
 import type { CSSProperties } from "react";
 import type { HomeContent, Locale } from "@/lib/types";
+import { localePath } from "@/lib/i18n";
 import { t } from "@/lib/utils";
 import { ContainerStackArt } from "./ContainerStackArt";
 
@@ -12,6 +14,7 @@ export function DurationSection({
   locale: Locale;
   content: HomeContent["duration"];
 }) {
+  const Arrow = locale === "ar" ? ArrowLeft : ArrowRight;
   return (
     <section className="bg-paper px-3 pt-3 sm:px-5 sm:pt-5">
       <div className="relative isolate overflow-hidden rounded-[2rem] bg-[#050404] text-white sm:rounded-[2.5rem]">
@@ -66,6 +69,17 @@ export function DurationSection({
                 <Clock className="h-3 w-3 text-gold" />
                 {t(content.note, locale)}
               </span>
+              <Link
+                href={localePath(locale, "/air-freight")}
+                className="mt-3 inline-flex items-center gap-1.5 text-[0.82rem] font-bold text-gold transition hover:text-gold/80"
+              >
+                {locale === "ar"
+                  ? "تحتاج سرعة أكبر؟ جرّب الشحن الجوي"
+                  : locale === "fr"
+                    ? "Besoin de rapidité ? Essayez le fret aérien"
+                    : "Need it faster? Try air freight"}
+                <Arrow className="h-3.5 w-3.5" />
+              </Link>
             </div>
           </div>
         </div>
