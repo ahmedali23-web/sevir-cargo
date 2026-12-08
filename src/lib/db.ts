@@ -36,16 +36,31 @@ const ensureDataDir = async () => {
   await fs.mkdir(DATA_DIR, { recursive: true });
 };
 
+const writeSeedAtomically = async (fresh: Database) => {
+  await ensureDataDir();
+  const tempFile = `${DB_FILE}.${process.pid}.${Date.now()}.tmp`;
+  await fs.writeFile(tempFile, JSON.stringify(fresh, null, 2), "utf8");
+  await fs.rename(tempFile, DB_FILE);
+};
+
 const readFromDisk = async (): Promise<Database> => {
   try {
     const raw = await fs.readFile(DB_FILE, "utf8");
     const parsed = JSON.parse(raw) as Database;
     return mergeDefaults(seedDatabase(), parsed);
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+    if ((error as NodeJS.ErrnoException).code === "ENOENT" || error instanceof SyntaxError) {
       const fresh = seedDatabase();
-      await ensureDataDir();
-      await fs.writeFile(DB_FILE, JSON.stringify(fresh, null, 2), "utf8");
+      try {
+        await writeSeedAtomically(fresh);
+      } catch {
+        try {
+          const raw = await fs.readFile(DB_FILE, "utf8");
+          return mergeDefaults(seedDatabase(), JSON.parse(raw) as Database);
+        } catch {
+          return fresh;
+        }
+      }
       return fresh;
     }
     throw error;

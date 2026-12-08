@@ -74,10 +74,10 @@ export function DurationSection({
                 className="mt-3 inline-flex items-center gap-1.5 text-[0.82rem] font-bold text-gold transition hover:text-gold/80"
               >
                 {locale === "ar"
-                  ? "تحتاج سرعة أكبر؟ جرّب الشحن الجوي"
+                  ? "تحتاج سرعة أكبر؟ جرّب الشحن الجوي (12–15 يومًا)"
                   : locale === "fr"
-                    ? "Besoin de rapidité ? Essayez le fret aérien"
-                    : "Need it faster? Try air freight"}
+                    ? "Besoin de rapidité ? Essayez le fret aérien (12–15 jours)"
+                    : "Need it faster? Try air freight (12–15 days)"}
                 <Arrow className="h-3.5 w-3.5" />
               </Link>
             </div>
